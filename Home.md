@@ -190,7 +190,7 @@ See the [LICENSE](../LICENSE) file for complete details.
 
 ## Getting Started
 
-Ready to begin your journey with Laturo? Head to **[Lesson 1: First Words](lessons/lesson1)** to take your first steps!
+Ready to begin your journey with Laturo? Head to **[Lesson 1: First Words](lesson1)** to take your first steps!
 
 ---
 
