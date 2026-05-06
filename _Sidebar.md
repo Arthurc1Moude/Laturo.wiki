@@ -7,7 +7,7 @@
 5. [Basic Questions](lessons/lesson5)
 6. [Regular Verbs and Actions](lessons/lesson6)
 
-
+## Others
 
 [Graduation](lessons/END)
 
